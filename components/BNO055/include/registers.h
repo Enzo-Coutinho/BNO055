@@ -1,8 +1,7 @@
 #ifndef REGISTERS_H
 #define REGISTERS_H
 
-namespace MAP_0 {
-    enum REGISTERS {
+enum REGISTERS_MAP_0 {
         MAG_RADIUS_MSB = 0x6A,
         MAG_RADIUS_LSB = 0x69,
         ACC_RADIUS_MSB = 0x68,
@@ -110,10 +109,8 @@ namespace MAP_0 {
         ACC_ID = 0x01,
         CHIP_ID = 0x00,
     };
-}
 
-namespace MAP_1 {
-    enum REGISTERS {
+enum REGISTERS_MAP_1 {
         UNIQUE_ID = 0x5F,
         GYR_AM_SET = 0x1F,
         GYR_AM_THRES = 0x1E,
@@ -138,8 +135,6 @@ namespace MAP_1 {
         GYR_CONFIG_0 = 0x0A,
         MAG_CONFIG = 0x09,
         ACC_CONFIG = 0x08,
-        PAGE_ID = 0x07
-    };
-}
+};
 
 #endif
